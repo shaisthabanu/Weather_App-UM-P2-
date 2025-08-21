@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <!-- Animated sky -->
+  <div class="sky">
+    <div class="cloud cloud-1"></div>
+    <div class="cloud cloud-2"></div>
+    <div class="cloud cloud-3"></div>
+  </div>
+
+  <main class="container">
+    <h1 class="app-title">Weather App</h1>
+
+    <!-- Search row -->
+    <div class="search-row">
+      <input id="cityInput" type="text" placeholder="Enter city (e.g., Hassan)">
+      <button id="searchBtn">Search</button>
+      <button id="geoBtn" title="Use my location">📍</button>
+    </div>
+
+    <!-- Search history -->
+    <div class="history-row">
+      <div class="history-title">Recent</div>
+      <div id="historyList" class="history-list"></div>
+      <button id="clearHistoryBtn" class="clear-btn">Clear</button>
+    </div>
+
+    <!-- Current Weather -->
+    <section id="current" class="card current">
+      <div class="current-left">
+        <h2 id="place">—</h2>
+        <p id="desc">—</p>
+        <p id="meta">—</p>
+      </div>
+      <div class="current-right">
+        <img id="icon" alt="weather" />
+        <div id="temp" class="temp">—°C</div>
+      </div>
+    </section>
+
+    <!-- 5-day Forecast -->
+    <section class="forecast">
+      <h2>5-Day Forecast</h2>
+      <div id="forecastGrid" class="forecast-grid"></div>
+    </section>
+
+    <!-- Status / errors -->
+    <p id="statusMsg" class="status"></p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
